@@ -1,0 +1,3 @@
+This page tries to describe the terminology described in the bot's config, user interface and logging messages.
+
+* [Orderbook](https://www.investopedia.com/terms/o/order-book.asp): An order book is an electronic list of buy and sell orders for a specific security or financial instrument, organized by price level. The order book lists the number of shares being bid or offered at each price point, or market depth. It also identifies the market participants behind the buy and sell orders, although some choose to remain anonymous. The order book is dynamic and constantly updated in real time throughout the day.
